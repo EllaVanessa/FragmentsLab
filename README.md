@@ -33,39 +33,15 @@ L’application permet de naviguer entre deux écrans sans changer d’activité
 
 ---
 
-## Technologies utilisées
 
-* Java
-* Android Studio
-* Fragments (Fragment API)
-* XML pour la conception des interfaces
-
----
-
-## Concepts abordés
-
-* Cycle de vie des fragments
-* FragmentManager et FragmentTransaction
-* Mise à jour dynamique de l’interface
-* Gestion des événements utilisateur
-* Sauvegarde et restauration de l’état
-
----
-
-## Exécution du projet
-
-1. Cloner le dépôt
-2. Ouvrir le projet avec Android Studio
-3. Exécuter l’application sur un émulateur ou un appareil réel
-
----
-
-## Auteur
-
-Projet réalisé dans le cadre d’un travail pratique à l’ENSA Marrakech
+## Images illustratives
 
 <img width="382" height="818" alt="image" src="https://github.com/user-attachments/assets/ec471c90-16f0-4ecd-ac95-856a146f1948" />
 <img width="373" height="812" alt="image" src="https://github.com/user-attachments/assets/928e3df5-ef34-43c9-b3b3-8ed20b6581f7" />
 <img width="386" height="825" alt="image" src="https://github.com/user-attachments/assets/95f134ce-9265-430d-b315-c7b3309d8dae" />
 <img width="385" height="820" alt="image" src="https://github.com/user-attachments/assets/a7e0f7c3-991b-4ff4-8f29-cd5b8c4a6554" />
+
+## Auteur
+
+Projet réalisé dans le cadre d’un travail pratique à l’ENSA Marrakech
 
